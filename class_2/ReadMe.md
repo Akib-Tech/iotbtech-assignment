@@ -1,0 +1,10 @@
+1. <em> and <i> are regarded italics, while em is for semantics emphasis, i is for stylistic italics. This implies that em is used to pass a message to the browser or screen reader to pay more attention or emphasis on the content of the em tag, while i tag only tries to make a difference in its content in order to distinguish it from other contents. em is used to reflect a particular content e.g I will come <em> tomorrow </em> the tomorrow expresses the real message of coming to the reader while <i> I will be here </i> will only define the expression without any emphasis to the reader.
+2. <strong>, <b> and <del> this three tags are used to pass a semantic expression to readers on the content it holds. strong and b tag tries to bold it content for user to see the intensity of the content among others, and the <del> used to strike-out a content without removing it from its counterparts, expresses the content as a past information for reader to make comparison.
+3. Aria-label which adds clarity to tags that does not hold visible contents. In scenarios of having a button which holds an icon, an aria-label to the button will define the icon purpose, in contrast to using an aria-label for an img tag as a replacement for the alt attribute. The img is better off being fixed by adding the alt  
+
+
+ASSESSIBILITY REFLECTION
+1. https://cvr.inecnigeria.org/ has it nav links having correct focus and hover effect. Just does not have the state to show the current page which the user is on, the form has its label visible, also has a correct focus behaviour. It is mobile responsive and also uses correct html semantics
+
+REFLECTION THINKING
+1. In designing an API the heading tags will be used to organize the contents of the API, with h1 showing the broad function of the API on that page, h2 stating the various section in which those functions are fragmented and h3 defining the ways each fragment is being used

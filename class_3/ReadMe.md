@@ -1,0 +1,6 @@
+1. For me to optimize a 5mb PNG, I need to resize to fit into various screen sizes using tools like paint or any picture resize software, and change the format to webp or avif. Then the <picture> tag will be used to display the avif version, and use the webp versison as a fallback. The img tag will be used to display the jpg version for browsers that might not support other file formats.
+2. srcset attribute is used to define breakpoint of image sizes based on various screen sizes. When a size is set for desktop screen without defining the absolute size for mobile screens, any user who tries to display such image via a mobile phone will encounter a challenge of displaying an image that is larger in size than its device.
+3. The target="_blank" redirects a user to a link provided in the href on another tab. The browser provides information of the existing tab where redirection occurs to the new tab in the background. The use of noopener is to prevent the new tab from getting access to the previous tab, which could expose the users informations to the newly opened tab.
+
+Engineering Thinking
+1. To display 50 images, I need to ensure the webp and avif file formats are displayed, while ensuring image sizes are made in line with the various screen sizes which it is supposed to be displayed. 
